@@ -1,5 +1,24 @@
 [
   {
+    "id": "news-liberty-air-and-electric-announces-wedgefield-florida-location-of",
+    "priority": "WATCH",
+    "project": "Liberty Air and Electric announces Wedgefield, Florida location offering AC repair and electrical services - USA Today",
+    "company": "USA Today",
+    "city": "DFW / North Texas — verify location",
+    "address": "Not listed in article",
+    "type": "Potential existing-facility electrical service — verify scope",
+    "scope": "Liberty Air and Electric announces Wedgefield, Florida location offering AC repair and electrical services USA Today",
+    "timing": "Dec 10, 2026",
+    "contact": "Not listed in source",
+    "title": "Not listed",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFFyMGo0eE1EeFhnb1ZhSVNwMWFNTl9hZXY1Xzl2T0RNS2ZVd21XVkh2QTVYUEl1U1ZtUllmMzBnZjNKdTVpcDQyZVUxU2xhOWw3OFE5UkFpejI5MHVoRGc5dmpaZ29wNmpTQWg3MTdVb1dJOHU2WWIwbEtjWHlsX21vNXVJd2dTUG5va0dNYTVYQkFFOFAyc1VocXpXcl9WWjU2QVZheWFUcTltS09uWWUzS3dwcGg3ZEZEZjIyQ2xPekRCZFNmYmh0Rkd2X0ZYUXI1bmVQX0stVUEtR3pRMVY4bEFrd01KYmVyQ3pR?oc=5",
+    "discovered": "2026-12-10",
+    "reason": "Automated public-news match only. Verify DFW location, existing-facility work, electrical scope, project status, and decision-maker before outreach."
+  },
+  {
     "id": "news-natgas-generator-deployment-evolution-powerx-expands-industrial-p",
     "priority": "WATCH",
     "project": "NATGAS GENERATOR DEPLOYMENT - Evolution PowerX Expands Industrial Power Applications with Major North American Energy Infrastructure Company - EnergyNow",
