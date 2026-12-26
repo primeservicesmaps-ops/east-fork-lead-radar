@@ -1,5 +1,24 @@
 [
   {
+    "id": "news-no-shelter-in-place-issued-as-lyondellbasell-continues-channelvie",
+    "priority": "WATCH",
+    "project": "No shelter in place issued as LyondellBasell continues Channelview plant shutdown - Click2Houston",
+    "company": "Click2Houston",
+    "city": "DFW / North Texas — verify location",
+    "address": "Not listed in article",
+    "type": "Potential existing-facility electrical service — verify scope",
+    "scope": "No shelter in place issued as LyondellBasell continues Channelview plant shutdown Click2Houston",
+    "timing": "Dec 25, 2026",
+    "contact": "Not listed in source",
+    "title": "Not listed",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRmVWT1E0MVB4Q1kxeUg5WWNXekpUbDFNU3gwZVVxT1ZqcFBabUgwWVlsaWF6bHA5OUEyNHl2a3drSk80TEFPNVdmWE9oQkpTS0t6aWVsT19sYVdHRm9BT0V0Z3gxQWx5MUp1dndjSzZnc2tRSGVySGw2WWFZWEdIWFpLRVFZaTVtYnh3RjFvRTRocnpWaWJqSjJJWUdLRFl2Q2ZaaEpndHRhVXFXeF91azJLMVdjM2NxWG5r?oc=5",
+    "discovered": "2026-12-25",
+    "reason": "Automated public-news match only. Verify DFW location, existing-facility work, electrical scope, project status, and decision-maker before outreach."
+  },
+  {
     "id": "news-information-on-lake-dallas-power-service-and-oncor-outage-tools-h",
     "priority": "WATCH",
     "project": "Information on Lake Dallas power service and Oncor outage tools - Hoodline",
