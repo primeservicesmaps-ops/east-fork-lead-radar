@@ -1,5 +1,24 @@
 [
   {
+    "id": "news-the-faa-outage-and-the-cable-plant-inside-the-building-lightwave-",
+    "priority": "WATCH",
+    "project": "The FAA outage and the cable plant inside the building - Lightwave Online",
+    "company": "Lightwave Online",
+    "city": "DFW / North Texas — verify location",
+    "address": "Not listed in article",
+    "type": "Potential existing-facility electrical service — verify scope",
+    "scope": "The FAA outage and the cable plant inside the building Lightwave Online",
+    "timing": "Dec 22, 2026",
+    "contact": "Not listed in source",
+    "title": "Not listed",
+    "phone": "",
+    "email": "",
+    "website": "",
+    "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNME1WaVBSZzNjbkY4OC1TWVQ1UVd5TTZaLWJqdU9BaGRscGJuZmx5aHczZU9XVTdoOXItQlZ6N203NW5ZMDhHREdVU3JXSVJqdWVveGpCS2JLcEFKc243dDZVdnR2eTYxT29QX0hRRU0yRlZnUzRvVTVBdE9qR0hkS2owTDJSLXowWllTLW9VTGVkRzhFMkJ2aWptdVl1MkRmVngtZUFFRnB6bk9T?oc=5",
+    "discovered": "2026-12-22",
+    "reason": "Automated public-news match only. Verify DFW location, existing-facility work, electrical scope, project status, and decision-maker before outreach."
+  },
+  {
     "id": "news-no-shelter-in-place-issued-as-lyondellbasell-continues-channelvie",
     "priority": "WATCH",
     "project": "No shelter in place issued as LyondellBasell continues Channelview plant shutdown - Click2Houston",
